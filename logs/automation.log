@@ -1,0 +1,42 @@
+13:04:54.396 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+13:04:55.126 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+13:04:56.990 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+13:04:57.008 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+13:05:09.372 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+13:05:09.731 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+13:12:01.475 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+13:12:02.399 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+13:12:04.480 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+13:12:04.487 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+13:12:09.886 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+13:12:10.061 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+13:12:25.146 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+13:12:25.886 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+13:12:28.225 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+13:12:28.225 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+13:12:32.955 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+13:12:33.146 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+10:52:11.019 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+10:52:11.303 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+10:52:11.889 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+10:52:11.917 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+10:52:14.640 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+10:52:14.713 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+11:18:54.472 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+11:18:54.761 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+11:18:55.523 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+11:18:55.527 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+11:18:58.442 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+11:18:58.518 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+11:24:56.443 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+11:24:56.989 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+11:24:57.926 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+11:24:57.986 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+11:25:06.664 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+11:25:06.755 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+13:40:59.579 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+13:41:00.246 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+13:41:03.722 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+13:41:03.729 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+13:41:11.858 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+13:41:12.287 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished

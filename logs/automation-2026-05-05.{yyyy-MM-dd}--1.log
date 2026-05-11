@@ -1,0 +1,44 @@
+13:37:46.234 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:37:46.241 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:37:46.243 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:37:46.259 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:37:46.285 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:37:46.288 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:37:46.290 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:37:46.332 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:37:46.369 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:37:46.373 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:37:46.375 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:37:46.444 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:37:46.466 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:37:46.469 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:37:46.469 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:37:46.484 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:37:46.511 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:37:46.515 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:37:46.515 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:37:46.543 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:37:46.576 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:37:46.576 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:37:46.579 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:37:46.602 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:37:46.733 [main] INFO  testCases.TC_LoginDDT - starting test case
+13:37:50.862 [main] INFO  testCases.TC_LoginDDT - fished test case
+13:37:50.885 [main] INFO  testCases.TC_LoginDDT - starting test case
+13:38:03.924 [main] INFO  testCases.TC_LoginDDT - starting test case
+13:38:16.949 [main] INFO  testCases.TC_LoginDDT - fished test case
+13:38:16.954 [main] INFO  testCases.TC_LoginDDT - starting test case
+13:38:28.954 [main] INFO  testCases.TC_LoginDDT - fished test case
+13:38:28.963 [main] INFO  testCases.TC_LoginDDT - starting test case
+13:38:31.499 [main] INFO  testCases.TC_LoginDDT - fished test case
+14:52:35.473 [main] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+14:52:35.768 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+14:52:36.511 [main] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+14:52:36.525 [main] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+14:52:40.676 [main] INFO  testCases.TC_AccountRegistrationTest - validating msg
+14:52:40.752 [main] INFO  testCases.TC_AccountRegistrationTest - test case finished
+14:53:23.616 [main] INFO  testCases.TC_login - starting test case
+14:53:28.283 [main] INFO  testCases.TC_login - Finished login test
+14:56:38.834 [main] INFO  testCases.TC_login - starting test case
+14:56:42.542 [main] INFO  testCases.TC_login - Finished login test
+12:07:21.970 [main] INFO  testCases.TC_login - starting test case

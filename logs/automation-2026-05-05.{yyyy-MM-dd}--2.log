@@ -1,0 +1,52 @@
+12:07:25.169 [main] INFO  testCases.TC_login - Finished login test
+12:08:28.663 [main] INFO  testCases.TC_login - starting test case
+12:08:33.141 [main] INFO  testCases.TC_login - Finished login test
+12:09:50.602 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:09:52.113 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:09:53.926 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+12:09:53.944 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+12:10:07.711 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:12:01.230 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:12:01.340 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:12:02.482 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:12:02.922 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:12:12.748 [TestNG-tests-2] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:12:13.556 [TestNG-tests-2] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:12:15.615 [TestNG-tests-2] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+12:12:15.615 [TestNG-tests-2] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+12:12:19.689 [TestNG-tests-2] INFO  testCases.TC_AccountRegistrationTest - validating msg
+12:12:19.826 [TestNG-tests-2] INFO  testCases.TC_AccountRegistrationTest - test case finished
+12:15:37.312 [main] INFO  testCases.TC_login - starting test case
+12:15:40.319 [main] INFO  testCases.TC_login - Finished login test
+12:16:26.626 [main] INFO  testCases.TC_login - starting test case
+12:16:30.686 [main] INFO  testCases.TC_login - Finished login test
+12:18:27.972 [main] INFO  testCases.TC_login - starting test case
+12:18:31.391 [main] INFO  testCases.TC_login - Finished login test
+12:22:56.700 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:22:56.700 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:22:57.144 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:22:57.325 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:25:21.204 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:25:21.235 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:25:21.704 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:25:21.821 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:26:03.371 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:26:03.365 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:26:03.911 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:26:04.075 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:26:51.276 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:26:51.537 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:26:52.257 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+12:26:52.257 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+12:26:55.523 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - validating msg
+12:26:55.564 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - test case finished
+12:26:58.923 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:26:59.143 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:26:59.726 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on register link
+12:26:59.728 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - Providing customer details...
+12:27:02.810 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - validating msg
+12:27:02.856 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - test case finished
+12:31:07.492 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:31:07.494 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - *****Starting TC1***************
+12:31:07.869 [TestNG-tests-1] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
+12:31:08.210 [TestNG-tests-3] INFO  testCases.TC_AccountRegistrationTest - clicked on my account link
